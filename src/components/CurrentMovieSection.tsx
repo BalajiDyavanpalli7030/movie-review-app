@@ -63,17 +63,17 @@ export default function CurrentMovieSection() {
             </h3>
 
             {/* Clear Button */}
-            <button
+            {/* <button
               onClick={handleClear}
               className="w-full bg-red-500 hover:bg-red-600 text-white py-2 rounded-lg transition-colors"
             >
               Clear
-            </button>
+            </button> */}
 
             {/* Drag Instruction */}
-            <p className="text-white/70 text-sm text-center mt-3">
+            {/* <p className="text-white/70 text-sm text-center mt-3">
               Drag to a rank position
-            </p>
+            </p> */}
           </div>
         ) : (
           <div className="bg-gray-800 border-2 border-dashed border-gray-600 rounded-lg p-6 h-96 flex items-center justify-center">
@@ -87,14 +87,14 @@ export default function CurrentMovieSection() {
       </div>
 
       {/* Instructions */}
-      <div className="mt-6 p-4 bg-gray-800 rounded-lg">
+      {/* <div className="mt-6 p-4 bg-gray-800 rounded-lg">
         <h3 className="text-white font-semibold mb-2">How to use:</h3>
         <ul className="text-gray-400 text-sm space-y-1">
           <li>• Select a movie from the list</li>
           <li>• Drag it to a rank position</li>
           <li>• Click two ranked movies to swap</li>
         </ul>
-      </div>
+      </div> */}
     </div>
   );
 }

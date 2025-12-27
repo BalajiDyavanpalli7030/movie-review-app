@@ -31,17 +31,17 @@ export default function MovieListSection() {
   return (
     <>
       <div className="w-80 bg-gray-900 p-6 rounded-lg shadow-2xl flex flex-col max-h-screen">
-        <div className="mb-4">
+        <div className="">
           <h2 className="text-2xl font-bold text-white mb-4">Movie List</h2>
           <button
             onClick={() => setIsModalOpen(true)}
-            className="w-full bg-gradient-to-r from-green-500 to-blue-500 hover:from-green-600 hover:to-blue-600 text-white py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105 shadow-lg"
+            className="w-full bg-gradient-to-r from-green-500 opacity-0 to-blue-500 hover:from-green-600 hover:to-blue-600 text-white py-3 rounded-lg font-semibold transition-all duration-300 hover:scale-105 shadow-lg"
           >
             + Add New Movie
           </button>
         </div>
 
-        <div className="flex-1 overflow-y-auto scrollbar-hide space-y-3">
+        <div className="flex-1 overflow-y-auto scrollbar-hide space-y-5 gap-5">
           {movieList.length === 0 ? (
             <div className="text-center text-gray-500 py-12">
               <div className="text-5xl mb-3">🎥</div>
@@ -69,7 +69,7 @@ export default function MovieListSection() {
                 </button>
 
                 {/* Movie Image */}
-                <div className="bg-white/10 rounded-lg h-32 flex items-center justify-center mb-3 overflow-hidden">
+                <div className="bg-white/10 rounded-lg flex items-center justify-center mb-3 overflow-hidden">
                   {movie.imageUrl ? (
                     <img 
                       src={movie.imageUrl} 

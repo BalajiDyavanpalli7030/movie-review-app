@@ -75,7 +75,7 @@ export default function RankedMovieCard({ rank, movie }: RankedMovieCardProps) {
         <div className="h-full flex items-center justify-center text-gray-500">
           <div className="text-center">
             <div className="text-4xl mb-2">+</div>
-            <div className="text-sm">Drop movie here</div>
+            {/* <div className="text-sm">Drop movie here</div> */}
           </div>
         </div>
       )}

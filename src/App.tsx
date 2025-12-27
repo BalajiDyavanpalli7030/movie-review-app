@@ -46,12 +46,12 @@ function App() {
       <div className="min-h-screen bg-gradient-to-br from-gray-900 via-purple-900 to-gray-900 p-6">
         {/* Header */}
         <header className="mb-8 text-center">
-          <h1 className="text-5xl font-bold text-white mb-2 animate-fade-in">
-            🎬 Movie Ranking App
+          <h1 className="text-8xl font-bold text-white mb-2 animate-fade-in">
+            🎬 My Best Movies of 2025
           </h1>
-          <p className="text-gray-300 text-lg animate-slide-up">
+          {/* <p className="text-gray-300 text-lg animate-slide-up">
             Create your Top 10 Movies of 2025
-          </p>
+          </p> */}
         </header>
 
         {/* Main Layout */}
@@ -70,7 +70,7 @@ function App() {
 
         {/* Footer */}
         <footer className="mt-8 text-center text-gray-400 text-sm">
-          <p>Drag movies to rank them • Click two ranked movies to swap positions</p>
+          {/* <p>Drag movies to rank them • Click two ranked movies to swap positions</p> */}
         </footer>
       </div>
 
